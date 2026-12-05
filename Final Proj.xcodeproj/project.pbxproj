@@ -271,6 +271,7 @@
 				DEVELOPMENT_TEAM = LXT5QQK4DQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Tell your Tale";
 				INFOPLIST_KEY_NSCameraUsageDescription = "We use the camera to scan a friend's Chef Code QR so you can add them instantly.";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We use the microphone so you can speak the ingredients you have on hand instead of typing them.";
 				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "We use speech recognition to turn your voice notes about ingredients into text.";
@@ -309,6 +310,7 @@
 				DEVELOPMENT_TEAM = LXT5QQK4DQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Tell your Tale";
 				INFOPLIST_KEY_NSCameraUsageDescription = "We use the camera to scan a friend's Chef Code QR so you can add them instantly.";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We use the microphone so you can speak the ingredients you have on hand instead of typing them.";
 				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "We use speech recognition to turn your voice notes about ingredients into text.";

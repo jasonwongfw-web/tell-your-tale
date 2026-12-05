@@ -115,7 +115,7 @@ struct TaleCompleteView: View {
         for chapter in tale.chapters {
             text += "\(chapter.narratedText)\n\n"
         }
-        text += "— Woven together by \(tale.playerNames.joined(separator: ", ")) with Tale Weave"
+        text += "— Woven together by \(tale.playerNames.joined(separator: ", ")) with Tell your Tale"
         return text
     }
 

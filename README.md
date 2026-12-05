@@ -1,6 +1,6 @@
-# Tale Weave
+# Tell your Tale
 
-Tale Weave turns a group of strangers into co-authors of a comedic skit in 60 seconds. Pass the phone around a group — each person answers a quick icebreaker question — and on-device AI weaves every answer into one continuous story, narrates it aloud, and illustrates every chapter.
+Tell your Tale turns a group of strangers into co-authors of a comedic skit in 60 seconds. Pass the phone around a group — each person answers a quick icebreaker question — and on-device AI weaves every answer into one continuous story, narrates it aloud, and illustrates every chapter.
 
 ## Key Technologies
 

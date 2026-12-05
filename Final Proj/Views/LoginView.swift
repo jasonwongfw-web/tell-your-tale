@@ -24,7 +24,7 @@ struct LoginView: View {
                     VStack(spacing: 20) {
                         ChefMascotView(size: 96, tint: themeColor)
 
-                        Text("Welcome to Tale Weave")
+                        Text("Welcome to Tell your Tale")
                             .font(.title2.bold())
                         Text("Turn strangers into co-authors in 60 seconds. Pass the phone, add a line, and watch the AI weave your story.")
                             .font(.subheadline)
