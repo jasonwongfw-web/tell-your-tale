@@ -1,30 +1,62 @@
-# Tell your Tale
+# Tell Your Tale 📖
 
-Tell your Tale turns a group of strangers into co-authors of a comedic skit in 60 seconds. Pass the phone around a group — each person answers a quick icebreaker question — and on-device AI weaves every answer into one continuous story, narrates it aloud, and illustrates every chapter.
+**Come with a stranger. Leave with a story.**
 
-## Key Technologies
+Tell Your Tale is an icebreaker iOS app that turns strangers into co-authors. Add the players, pick a genre, and take turns answering playful AI-generated questions. The app then weaves everyone's answers into one short story you created together.
 
-- **SwiftUI** + the **Observation framework** (`@Observable`, `@State`/`@Environment`) for MVVM architecture
-- **Firebase Authentication** — email/password sign-in
-- **Cloud Firestore** — real-time saved-story storage with owner-scoped security rules
-- **Apple FoundationModels** — on-device LLM for icebreaker prompt generation and story-weaving, using Guided Generation (`@Generable`/`@Guide`)
-- **Apple Image Playground** — on-device image generation for chapter illustrations
-- **Speech framework** (`SFSpeechRecognizer`) — voice-to-text answer input
-- **AVSpeechSynthesizer** — the finished story narrated aloud
-- Structured concurrency (async/await, task-group-based timeouts) with guaranteed graceful fallback if on-device AI is slow or unavailable
+Built for the **#BCSwift Student App Showcase** at Boston College.
 
-## Screenshots
+---
+
+## 🎬 Demo Video
+
+[![Tell Your Tale – 60 second demo](https://img.youtube.com/vi/hfum8rAAKuQ/hqdefault.jpg)](https://youtu.be/hfum8rAAKuQ)
+
+▶️ [Watch the 60-second demo on YouTube](https://youtu.be/hfum8rAAKuQ)
+
+---
+
+## 📱 Screenshots
 
 | My Tales | New Tale | Finished Story |
-|---|---|---|
-| ![My Tales](screenshots/01-my-tales.png) | ![New Tale](screenshots/02-new-tale.png) | ![Finished Story](screenshots/03-finished-story.png) |
+|:---:|:---:|:---:|
+| <img src="screenshots/01-my-tales.png" width="200"> | <img src="screenshots/02-new-tale.png" width="200"> | <img src="screenshots/03-finished-story.png" width="200"> |
 
-## Demo Video
+---
 
-> 🎬 **[Add your 60-second demo video link here once uploaded to YouTube]**
->
-> Once you have the YouTube link, send it to Claude and ask: *"Here is a link to a YouTube demonstration video. Please create the markup that I can paste into a GitHub README that will show the thumbnail for the video and open the video when clicked."*
+## ✨ Features
 
-## Contact
+- **Account sign-in** with email and password (Firebase Authentication)
+- **Multiplayer on one phone**: add two or more players and pass the phone around
+- **Five genres**: Fairy Tale, Sci-Fi, Mystery, Comedy and Spooky
+- **AI-generated questions**: each player gets a fun, genre-themed prompt on their turn
+- **Speak or type your answer**, using voice input or the keyboard
+- **AI story generation**: everyone's answers are woven into one short story, narrated aloud and illustrated
+- **My Tales**: a library of your past stories that you can reread and share
 
-[LinkedIn — Jason Wong](https://www.linkedin.com/in/jason-wong-entrepreneur/)
+---
+
+## 🛠️ Built With
+
+- Swift & SwiftUI, Observation framework (`@Observable`)
+- Firebase Authentication & Cloud Firestore
+- Apple **FoundationModels** — on-device LLM for questions and story-weaving (Guided Generation with `@Generable`/`@Guide`)
+- Apple **Image Playground** — on-device illustration generation
+- Apple **Speech** framework — voice-to-text answer input
+- **AVSpeechSynthesizer** — the finished story narrated aloud
+
+---
+
+## 🚀 Getting Started
+
+1. Clone the repo:
+   `git clone https://github.com/jasonwongfw-web/tell-your-tale.git`
+2. Open the project in Xcode.
+3. Add your own `GoogleService-Info.plist` from the Firebase console. It isn't included in this repo.
+4. Build and run on a device or simulator running iOS 26+. (AI question/story generation and illustration require Apple Intelligence-capable hardware; on other devices the app still runs and falls back to a local story template.)
+
+---
+
+## 👤 Author
+
+**Jason Wong**: Queen's University Belfast, on exchange at Boston College Carroll School of Management
