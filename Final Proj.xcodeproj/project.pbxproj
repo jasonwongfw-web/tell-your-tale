@@ -6,6 +6,12 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		578CB8A630C28A20001A28B7 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 578CB8A530C28A20001A28B7 /* FirebaseAuth */; };
+		578CB8A830C28A20001A28B7 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 578CB8A730C28A20001A28B7 /* FirebaseStorage */; };
+		578CB8AB30C28A9D001A28B7 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 578CB8AA30C28A9D001A28B7 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		578CB86B30C27DED001A28B7 /* Final Proj.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Final Proj.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -22,6 +28,9 @@
 		578CB86830C27DED001A28B7 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				578CB8A630C28A20001A28B7 /* FirebaseAuth in Frameworks */,
+				578CB8A830C28A20001A28B7 /* FirebaseStorage in Frameworks */,
+				578CB8AB30C28A9D001A28B7 /* FirebaseFirestore in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -31,6 +40,7 @@
 			isa = PBXGroup;
 			children = (
 				578CB86D30C27DED001A28B7 /* Final Proj */,
+				578CB8A930C28A9D001A28B7 /* Frameworks */,
 				578CB86C30C27DED001A28B7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +51,13 @@
 				578CB86B30C27DED001A28B7 /* Final Proj.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		578CB8A930C28A9D001A28B7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -60,6 +77,11 @@
 				578CB86D30C27DED001A28B7 /* Final Proj */,
 			);
 			name = "Final Proj";
+			packageProductDependencies = (
+				578CB8A530C28A20001A28B7 /* FirebaseAuth */,
+				578CB8A730C28A20001A28B7 /* FirebaseStorage */,
+				578CB8AA30C28A9D001A28B7 /* FirebaseFirestore */,
+			);
 			productName = "Final Proj";
 			productReference = 578CB86B30C27DED001A28B7 /* Final Proj.app */;
 			productType = "com.apple.product-type.application";
@@ -88,6 +110,9 @@
 			);
 			mainGroup = 578CB86230C27DED001A28B7;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				578CB8A430C28A20001A28B7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 578CB86C30C27DED001A28B7 /* Products */;
 			projectDirPath = "";
@@ -246,19 +271,25 @@
 				DEVELOPMENT_TEAM = LXT5QQK4DQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We use the camera to scan a friend's Chef Code QR so you can add them instantly.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We use the microphone so you can speak the ingredients you have on hand instead of typing them.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "We use speech recognition to turn your voice notes about ingredients into text.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.jason.Final-Proj";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -278,19 +309,25 @@
 				DEVELOPMENT_TEAM = LXT5QQK4DQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We use the camera to scan a friend's Chef Code QR so you can add them instantly.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We use the microphone so you can speak the ingredients you have on hand instead of typing them.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "We use speech recognition to turn your voice notes about ingredients into text.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.jason.Final-Proj";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -320,6 +357,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		578CB8A430C28A20001A28B7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		578CB8A530C28A20001A28B7 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 578CB8A430C28A20001A28B7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		578CB8A730C28A20001A28B7 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 578CB8A430C28A20001A28B7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		578CB8AA30C28A9D001A28B7 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 578CB8A430C28A20001A28B7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 578CB86330C27DED001A28B7 /* Project object */;
 	validationLevel = 1;
